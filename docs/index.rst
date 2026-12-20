@@ -1,7 +1,7 @@
 idi-manageorders-sdk
 ====================
 
-ShopWorks ManageOrders API SDK
+A typed Python client for the ManageOrders API: pushing orders and tracking to OnSite.
 
 Module Index
 ------------

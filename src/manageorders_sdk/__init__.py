@@ -1,4 +1,4 @@
-"""ShopWorks ManageOrders API SDK."""
+"""ManageOrders API SDK."""
 
 from .client import ManageOrdersClient
 

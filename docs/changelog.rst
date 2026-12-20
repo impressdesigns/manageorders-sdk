@@ -1,6 +1,7 @@
 Changelog
 =========
 
+- :release:`0.9.0 <20th December 2026>`
 - :feature:`-` Switch the HTTP client from httpx to niquests. Uploads return a :class:`niquests.Response`, a
   failed sign-in raises :class:`niquests.HTTPError`, and ``ManageOrdersClient`` takes a ``timeout`` (five
   seconds, as before)

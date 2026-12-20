@@ -1,7 +1,7 @@
 [project]
 name = "idi-manageorders-sdk"
 version = "0.9.0"
-description = "ShopWorks ManageOrders API SDK"
+description = "ManageOrders API SDK"
 authors = [
     { name = "Bradley Reynolds", email = "bradley.reynolds@impressdesigns.com" },
 ]
