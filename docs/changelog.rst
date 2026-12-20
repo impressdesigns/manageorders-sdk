@@ -6,6 +6,7 @@ Changelog
   failed sign-in raises :class:`niquests.HTTPError`, and ``ManageOrdersClient`` takes a ``timeout`` (five
   seconds, as before)
 - :support:`-` Require Python 3.14, the floor the other Impress Designs SDKs already share
+- :support:`-` Build with ``flit_core``, the PyPA build backend, instead of ``uv_build``, so the sdist and wheel carry the ``LICENSE`` file
 
 - :release:`0.8.0 <27th June 2025>`
 - :feature:`-` Make date fields actual date types
