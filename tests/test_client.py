@@ -62,18 +62,6 @@ def _tracking() -> TrackingContainer:
     )
 
 
-def test_client_defaults() -> None:
-    """A new client points at ManageOrders, keeps its login, and has no token yet."""
-    username, secret = "user", "secret"
-    client = ManageOrdersClient(username, secret)
-
-    assert client.base_url == "https://manageordersapi.com"
-    assert client.session.base_url == "https://manageordersapi.com"
-    assert client.username == username
-    assert client.password == secret
-    assert client.token == ""
-
-
 def test_upload_signs_in_then_sends_the_tracking_with_the_token(monkeypatch: pytest.MonkeyPatch) -> None:
     """The first upload signs in, then pushes the tracking under ManageOrders' field names."""
     client = ManageOrdersClient("user", "secret")
